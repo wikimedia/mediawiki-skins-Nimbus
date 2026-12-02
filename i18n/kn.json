@@ -1,9 +1,14 @@
 {
 	"@metadata": {
 		"authors": [
+			"Srf123",
 			"ಮಲ್ನಾಡಾಚ್ ಕೊಂಕ್ಣೊ"
 		]
 	},
+	"nimbus-didyouknow": "ನಿಮಗೆ ಗೊತ್ತೇ",
+	"nimbus-editthispage": "ಈ ಪುಟವನ್ನು ಬದಲಾಯಿಸಿ",
 	"nimbus-login": "ಲಾಗಿನ್",
-	"nimbus-logout": "ಲಾಗ್ ಔಟ್ ಆಗಬೇಕೇ?"
+	"nimbus-logout": "ಲಾಗ್ ಔಟ್ ಆಗಬೇಕೇ?",
+	"nimbus-talkpage": "ಈ ಪುಟವನ್ನು ಚರ್ಚಿಸಿ",
+	"nimbus-welcome": "{{GENDER:$2|ಸುಸ್ವಾಗತ}} $1"
 }
