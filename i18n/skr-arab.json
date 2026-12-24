@@ -1,9 +1,26 @@
 {
 	"@metadata": {
 		"authors": [
-			"Saraiki"
+			"Saraiki",
+			"Tauqeerkhansurani"
 		]
 	},
+	"nimbus-desc": "Nimbus سکن",
+	"nimbus-advertise": "اشتہار ݙیوو",
+	"nimbus-contribute": "حصہ گھنو",
+	"nimbus-didyouknow": "کیا تساں ڄاݨدے ہو",
+	"nimbus-editthispage": "ایہ صفحہ ترمیم کرو",
+	"nimbus-featuredimage": "نمایاں تصویر",
+	"nimbus-featureduser": "نمایاں ورتن آلا",
+	"nimbus-login": "لاگ ان",
+	"nimbus-logout": "لاگ آؤٹ کرݨا ہے؟",
+	"nimbus-more-actions": "ودھ عمل",
+	"nimbus-more-wikis": "ودھ وکیاں",
+	"nimbus-pages-can-be-edited": "ایہ صفحہ ترمیم تھی سڳدا ہے۔<br /> کیا ایہ صفحہ نامکمل ہے؟ کیا کجھ غلط ہے؟<br /> <b>اینکوں بدلو!</b>",
 	"nimbus-profile": "پروفائل",
-	"nimbus-signup": "سائن اپ"
+	"nimbus-recent-contributors": "ایں صفحے دے حالیہ حصہ دار",
+	"nimbus-recent-contributors-info": "ایں صفحے تے ڳالھ مہاڑ کرو",
+	"nimbus-signup": "سائن اپ",
+	"nimbus-talkpage": "ایں صفحے تے بحث کرو",
+	"nimbus-welcome": "{{GENDER:$2|ست بسم اللہ}} $1"
 }
